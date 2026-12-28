@@ -278,6 +278,6 @@ setInterval(()=>{if(get('consent'))loadWx()},9e5);
 render();
 setTimeout(()=>{const sp=$('#splash-screen');sp.style.display='none';sp.style.pointerEvents='none';if(get('consent'))refresh();else openM('#consent')},1500);
 });
-</script>
+</script><script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }</script>
 </body>
 </html>
