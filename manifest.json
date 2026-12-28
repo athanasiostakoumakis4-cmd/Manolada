@@ -1,0 +1,16 @@
+{
+  "name": "Manolada Guide",
+  "short_name": "Manolada",
+  "description": "Local guide and agricultural weather for Old and New Manolada",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1f1d",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "1080x1080",
+      "type": "image/png"
+    }
+  ]
+}
