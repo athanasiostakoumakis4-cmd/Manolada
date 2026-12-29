@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.athanasiostakoumakis4_cmd.twa",
+        "sha256_cert_fingerprints": ["F3:DB:CE:2F:6F:AE:16:68:77:F1:11:13:F9:C6:A1:2C:25:F1:0B:AF:1B:CA:4E:94:47:D1:5D:73:4D:FE:92:CE"]
+      }
+    }]
